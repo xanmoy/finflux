@@ -1,0 +1,17 @@
+.gradle/
+**/build/
+local.properties
+.idea/
+*.iml
+*.jks
+*.keystore
+.env*
+*.db*
+*.sqlite*
+*.csv
+*.xlsx
+*.pdf
+*.zip
+/private/
+/exports/
+/datasets/
